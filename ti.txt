@@ -1,0 +1,62 @@
+[SENHA]
+
+Palavras-chave:
+senha
+esqueci senha
+resetar senha
+
+Resposta:
+Entre em contato com o setor de TI para redefinição da senha.
+
+--------------------------------------------------
+
+[EMAIL]
+
+Palavras-chave:
+email
+e-mail
+outlook
+correio eletrônico
+
+Resposta:
+Caso tenha problemas com o e-mail corporativo, procure o TI.
+
+--------------------------------------------------
+
+[COMPUTADOR]
+
+Palavras-chave:
+computador
+pc
+notebook
+não liga
+nao liga
+
+Resposta:
+Entre em contato com o TI para análise do equipamento.
+
+--------------------------------------------------
+
+[INTERNET]
+
+Palavras-chave:
+internet
+rede
+wifi
+wi-fi
+
+Resposta:
+Verifique a conexão e informe o TI caso o problema persista.
+
+--------------------------------------------------
+
+[SISTEMA]
+
+Palavras-chave:
+sistema
+erp
+travando
+erro sistema
+
+Resposta:
+Informe o TI sobre o problema para investigação.

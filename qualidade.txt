@@ -1,0 +1,58 @@
+[NAO_CONFORMIDADE]
+
+Palavras-chave:
+não conformidade
+nao conformidade
+nc
+
+Resposta:
+Uma não conformidade ocorre quando um requisito não é atendido.
+
+--------------------------------------------------
+
+[PECA_DEFEITO]
+
+Palavras-chave:
+peça defeito
+peca defeito
+produto defeito
+
+Resposta:
+Separe o material e informe imediatamente seu gestor ou a Qualidade.
+
+--------------------------------------------------
+
+[RETRABALHO]
+
+Palavras-chave:
+retrabalho
+corrigir peça
+corrigir peca
+
+Resposta:
+Retrabalho é a correção de um produto ou processo para atender aos requisitos definidos.
+
+--------------------------------------------------
+
+[AUDITORIA]
+
+Palavras-chave:
+auditoria
+auditor
+
+Resposta:
+Durante auditorias, responda com transparência e siga as orientações fornecidas.
+
+--------------------------------------------------
+
+[MELHORIA_CONTINUA]
+
+Palavras-chave:
+melhoria contínua
+melhoria continua
+kaizen
+sugestão melhoria
+sugestao melhoria
+
+Resposta:
+Toda sugestão de melhoria pode ser apresentada ao gestor ou ao setor da Qualidade.

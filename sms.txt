@@ -1,0 +1,81 @@
+[SMS_RESPONSAVEL]
+
+Palavras-chave:
+sms
+segurança
+seguranca
+meio ambiente
+saúde ocupacional
+saude ocupacional
+
+Resposta:
+Para assuntos de Segurança, Meio Ambiente e Saúde, procure o setor de SMS ou seu gestor.
+
+--------------------------------------------------
+
+[EPI]
+
+Palavras-chave:
+epi
+equipamento proteção
+equipamento protecao
+óculos
+oculos
+luva
+capacete
+protetor auricular
+
+Resposta:
+O uso dos EPIs obrigatórios deve ser respeitado conforme a atividade executada.
+
+--------------------------------------------------
+
+[TROCA_EPI]
+
+Palavras-chave:
+troca epi
+epi danificado
+epi quebrado
+novo epi
+
+Resposta:
+Solicite a substituição ao seu gestor ou ao setor de SMS.
+
+--------------------------------------------------
+
+[ACIDENTE]
+
+Palavras-chave:
+acidente
+acidente trabalho
+machucado
+lesão
+lesao
+
+Resposta:
+Comunique imediatamente seu gestor e o setor de SMS.
+
+--------------------------------------------------
+
+[QUASE_ACIDENTE]
+
+Palavras-chave:
+quase acidente
+incidente
+situação perigosa
+situacao perigosa
+
+Resposta:
+Todo quase acidente deve ser comunicado ao gestor e ao SMS.
+
+--------------------------------------------------
+
+[DDS]
+
+Palavras-chave:
+dds
+dialogo diário segurança
+dialogo diario seguranca
+
+Resposta:
+DDS significa Diálogo Diário de Segurança e tem como objetivo reforçar práticas seguras de trabalho.

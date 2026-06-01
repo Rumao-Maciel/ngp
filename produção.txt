@@ -1,0 +1,70 @@
+[ORDEM_PRODUCAO]
+
+Palavras-chave:
+op
+ordem produção
+ordem producao
+
+Resposta:
+Consulte seu gestor ou o sistema utilizado pela empresa.
+
+--------------------------------------------------
+
+[FALTA_MATERIAL]
+
+Palavras-chave:
+faltou material
+sem material
+material acabou
+
+Resposta:
+Comunique imediatamente seu gestor ou responsável pelo abastecimento.
+
+--------------------------------------------------
+
+[FALHA_MAQUINA]
+
+Palavras-chave:
+máquina parada
+maquina parada
+falha máquina
+falha maquina
+
+Resposta:
+Pare a operação de forma segura e comunique a manutenção ou seu gestor.
+
+--------------------------------------------------
+
+[PROBLEMA_PROCESSO]
+
+Palavras-chave:
+problema processo
+erro processo
+processo errado
+
+Resposta:
+Informe imediatamente seu gestor para análise.
+
+--------------------------------------------------
+
+[PROGRAMACAO]
+
+Palavras-chave:
+programação produção
+programacao producao
+planejamento produção
+
+Resposta:
+Consulte o planejamento ou seu gestor imediato.
+
+--------------------------------------------------
+
+[DESPERDICIO]
+
+Palavras-chave:
+desperdício
+desperdicio
+perda material
+
+Resposta:
+Comunique seu gestor para avaliação e implementação de melhorias.

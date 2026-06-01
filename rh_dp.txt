@@ -1,0 +1,342 @@
+[RH_RESPONSAVEIS]
+
+Palavras-chave:
+rh
+recursos humanos
+quem é do rh
+quem trabalha no rh
+quem cuida do rh
+responsável rh
+responsavel rh
+equipe rh
+
+Resposta:
+O RH é composto por Mônica (Psicóloga) e Dhanna (Assistente de RH).
+
+--------------------------------------------------
+
+[DP_RESPONSAVEL]
+
+Palavras-chave:
+dp
+departamento pessoal
+quem é do dp
+quem trabalha no dp
+quem cuida do dp
+responsável dp
+responsavel dp
+
+Resposta:
+A responsável pelo Departamento Pessoal é Suzana.
+
+--------------------------------------------------
+
+[FERIAS]
+
+Palavras-chave:
+férias
+ferias
+tirar férias
+tirar ferias
+saldo férias
+saldo ferias
+férias vencidas
+ferias vencidas
+descansar
+descanso
+programar férias
+programar ferias
+
+Resposta:
+As férias devem ser solicitadas com antecedência mínima de 30 dias junto ao gestor e ao RH. Para consultar saldo ou situação de férias, procure Suzana.
+
+--------------------------------------------------
+
+[PAGAMENTO_FERIAS]
+
+Palavras-chave:
+pagamento férias
+pagamento ferias
+receber férias
+receber ferias
+quando recebo férias
+quando recebo ferias
+
+Resposta:
+O pagamento das férias segue os prazos legais estabelecidos pela legislação trabalhista.
+
+--------------------------------------------------
+
+[SALARIO]
+
+Palavras-chave:
+salário
+salario
+pagamento
+recebimento
+receber salário
+receber salario
+quando recebo
+dia pagamento
+folha pagamento
+
+Resposta:
+O salário é pago no dia 05 de cada mês.
+
+--------------------------------------------------
+
+[ADIANTAMENTO]
+
+Palavras-chave:
+adiantamento
+vale
+vale salarial
+adiantamento salarial
+quando recebo adiantamento
+
+Resposta:
+O adiantamento salarial é pago no dia 20 de cada mês.
+
+--------------------------------------------------
+
+[VALE_ALIMENTACAO]
+
+Palavras-chave:
+vale alimentação
+vale alimentacao
+alimentação
+alimentacao
+cartão alimentação
+cartao alimentacao
+
+Resposta:
+O vale alimentação é disponibilizado no dia 25 de cada mês.
+
+--------------------------------------------------
+
+[HOLERITE]
+
+Palavras-chave:
+holerite
+contracheque
+demonstrativo pagamento
+segunda via holerite
+cópia holerite
+copia holerite
+
+Resposta:
+O holerite é enviado para o e-mail pessoal. Caso precise de uma segunda via, solicite à Suzana.
+
+--------------------------------------------------
+
+[ERRO_SALARIO]
+
+Palavras-chave:
+salário errado
+salario errado
+não recebi salário
+nao recebi salario
+erro pagamento
+pagamento incorreto
+
+Resposta:
+Procure Suzana para análise e verificação da situação.
+
+--------------------------------------------------
+
+[BENEFICIOS]
+
+Palavras-chave:
+benefícios
+beneficios
+vantagens
+benefício empresa
+beneficio empresa
+
+Resposta:
+Para informações sobre benefícios oferecidos pela empresa, procure Mônica ou Dhanna.
+
+--------------------------------------------------
+
+[PLANO_SAUDE]
+
+Palavras-chave:
+plano saúde
+plano saude
+convênio
+convenio médico
+convenio medico
+assistência médica
+assistencia medica
+
+Resposta:
+Para informações sobre plano de saúde e inclusão de dependentes, procure Mônica ou Dhanna.
+
+--------------------------------------------------
+
+[VALE_TRANSPORTE]
+
+Palavras-chave:
+vale transporte
+vt
+transporte
+ônibus
+onibus
+cartão transporte
+cartao transporte
+
+Resposta:
+Solicitações e alterações relacionadas ao vale-transporte devem ser tratadas com Suzana.
+
+--------------------------------------------------
+
+[PONTO]
+
+Palavras-chave:
+ponto
+bater ponto
+esqueci ponto
+não bati ponto
+nao bati ponto
+registro ponto
+ajuste ponto
+
+Resposta:
+Caso tenha esquecido de registrar o ponto, informe imediatamente seu gestor e solicite o ajuste conforme procedimento interno.
+
+--------------------------------------------------
+
+[BANCO_HORAS]
+
+Palavras-chave:
+banco horas
+banco de horas
+saldo horas
+horas extras
+hora extra
+consultar horas
+
+Resposta:
+Para consultar saldo de banco de horas ou horas extras, procure Suzana ou seu gestor.
+
+--------------------------------------------------
+
+[ATESTADO]
+
+Palavras-chave:
+atestado
+atestado médico
+atestado medico
+entregar atestado
+prazo atestado
+afastamento médico
+afastamento medico
+
+Resposta:
+O atestado deve ser encaminhado ao RH o mais rápido possível após sua emissão.
+
+--------------------------------------------------
+
+[ATESTADO_RECUSADO]
+
+Palavras-chave:
+atestado recusado
+problema atestado
+atestado não aceito
+atestado nao aceito
+
+Resposta:
+Procure o RH para esclarecimentos e orientações.
+
+--------------------------------------------------
+
+[DADOS_CADASTRAIS]
+
+Palavras-chave:
+alterar endereço
+alterar endereco
+alterar telefone
+alterar email
+atualizar cadastro
+dados cadastrais
+mudança endereço
+mudanca endereco
+
+Resposta:
+Para atualização de dados cadastrais, procure Mônica ou Dhanna.
+
+--------------------------------------------------
+
+[DOCUMENTOS]
+
+Palavras-chave:
+declaração trabalho
+declaracao trabalho
+comprovante renda
+documentos admissionais
+declaração empresa
+declaracao empresa
+
+Resposta:
+Declarações e documentos podem ser solicitados ao RH. Comprovante de renda deve ser solicitado à Suzana.
+
+--------------------------------------------------
+
+[RECRUTAMENTO_INTERNO]
+
+Palavras-chave:
+vaga interna
+recrutamento interno
+processo seletivo interno
+promoção interna
+promocao interna
+
+Resposta:
+As oportunidades internas são divulgadas pelos canais oficiais da empresa. Procure Mônica ou Dhanna para mais informações.
+
+--------------------------------------------------
+
+[ADMISSAO]
+
+Palavras-chave:
+admissão
+admissao
+contratação
+contratacao
+documentos admissão
+documentos admissao
+
+Resposta:
+Para informações sobre admissão e documentação necessária, procure o RH.
+
+--------------------------------------------------
+
+[DESLIGAMENTO]
+
+Palavras-chave:
+rescisão
+rescisao
+desligamento
+pedido demissão
+pedido demissao
+acerto rescisão
+acerto rescisao
+
+Resposta:
+Questões relacionadas a desligamento e rescisão devem ser tratadas com Suzana.
+
+--------------------------------------------------
+
+[DUVIDAS_GERAIS]
+
+Palavras-chave:
+ajuda
+dúvida
+duvida
+informação
+informacao
+orientação
+orientacao
+
+Resposta:
+Posso ajudar com assuntos de RH e Departamento Pessoal. Caso a informação não esteja disponível, procure o setor responsável.

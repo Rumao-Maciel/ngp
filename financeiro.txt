@@ -1,0 +1,55 @@
+[REEMBOLSO]
+
+Palavras-chave:
+reembolso
+solicitar reembolso
+receber reembolso
+
+Resposta:
+O reembolso deve ser solicitado ao financeiro com os comprovantes e aprovação do gestor.
+
+--------------------------------------------------
+
+[PRAZO_REEMBOLSO]
+
+Palavras-chave:
+prazo reembolso
+quando recebo reembolso
+
+Resposta:
+Os reembolsos seguem o cronograma financeiro da empresa.
+
+--------------------------------------------------
+
+[NOTA_FISCAL]
+
+Palavras-chave:
+nota fiscal
+enviar nota
+nf
+
+Resposta:
+As notas fiscais devem ser encaminhadas ao financeiro conforme procedimento interno.
+
+--------------------------------------------------
+
+[PAGAMENTO_PENDENTE]
+
+Palavras-chave:
+pagamento pendente
+não recebi pagamento
+nao recebi pagamento
+
+Resposta:
+Entre em contato com o setor financeiro para análise.
+
+--------------------------------------------------
+
+[COMPROVANTE_PAGAMENTO]
+
+Palavras-chave:
+comprovante pagamento
+comprovante financeiro
+
+Resposta:
+Solicite o comprovante diretamente ao financeiro.
